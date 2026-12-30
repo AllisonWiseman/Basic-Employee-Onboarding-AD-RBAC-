@@ -13,7 +13,7 @@ Proposal:
 Rebuild a basic employee life cycle pipeline using active directory as the identity structure for NorthStar Medical Group.
 
 Result:
-I Built NMG.com domain on Windows Server, designed a department-based OU structure for four business units, implemented RBAC using security groups mapped to each department, and provisioned 15 users with standardized naming conventions and attribute consistency. I provisioned 15 user accounts with consistent SAMAccountName and UPN formatting across four departments. Then I diagnosed and resolved a multi-cause identity incident involving incorrect OU placement and missing security group membership.
+I built NMG.com domain on Windows Server, designed a department-based OU structure for four business units, implemented RBAC using security groups mapped to each department, and provisioned 15 users with standardized naming conventions and attribute consistency. I provisioned 15 user accounts with consistent SAMAccountName and UPN formatting across four departments. Then I diagnosed and resolved a multi-cause identity incident involving incorrect OU placement and missing security group membership.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
